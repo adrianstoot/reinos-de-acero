@@ -1,0 +1,8 @@
+node_modules/
+dist/
+artifacts/
+logs/
+*.log
+Captura*.JPG
+mapa clash royale inspiracion.jpg
+.DS_Store

@@ -1,0 +1,22 @@
+{
+  "name": "medieval-arena-rts-prototype",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate:assets": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/process-imagegen-assets.ps1",
+    "clean:cards": "python scripts/clean-card-alpha.py",
+    "process:arena": "python scripts/process-arena-centered.py",
+    "process:units": "python scripts/process-unit-sprites.py",
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc && vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "phaser": "^3.90.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}

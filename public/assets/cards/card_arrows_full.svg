@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="768" viewBox="0 0 512 768">
+  <defs>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#000" flood-opacity=".35"/>
+    </filter>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f1eee3"/>
+      <stop offset=".5" stop-color="#8c9399"/>
+      <stop offset="1" stop-color="#30343b"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff0a5"/>
+      <stop offset=".52" stop-color="#b88731"/>
+      <stop offset="1" stop-color="#5f3b16"/>
+    </linearGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffc2ff"/>
+      <stop offset=".45" stop-color="#a31ee7"/>
+      <stop offset="1" stop-color="#451168"/>
+    </linearGradient>
+  </defs>
+  
+  <rect x="36" y="30" width="440" height="708" rx="38" fill="#171615" filter="url(#soft)"/>
+  <rect x="52" y="46" width="408" height="676" rx="28" fill="#493522"/>
+  <rect x="72" y="72" width="368" height="544" rx="24" fill="#d9c596"/>
+  <clipPath id="artClip"><rect x="78" y="80" width="356" height="508" rx="22"/></clipPath>
+  <g clip-path="url(#artClip)">
+    <rect x="78" y="80" width="356" height="508" fill="#d7c9a6"/>
+    <path d="M78 80 L434 80 L434 588 L78 588 Z" fill="url(#sky)" opacity="0"/>
+    <circle cx="386" cy="112" r="142" fill="#607d9a" opacity=".13"/>
+    <path d="M78 500 C176 418 324 436 434 508 L434 588 L78 588 Z" fill="#8c9b7b" opacity=".45"/>
+    <rect x="96" y="96" width="320" height="520" rx="50" fill="#172334"/><path d="M120 560 C190 340 292 228 420 132" stroke="#dfe8f1" stroke-width="12"/><path d="M176 590 C226 350 306 250 446 174" stroke="#bad9ff" stroke-width="12"/><path d="M84 506 C184 300 284 176 394 90" stroke="#aeb8c4" stroke-width="12"/><g fill="#d58a48"><path d="M410 122 L468 92 L438 152 Z"/><path d="M436 166 L492 134 L468 196 Z"/><path d="M382 82 L438 50 L412 112 Z"/></g>
+  </g>
+  <rect x="64" y="622" width="384" height="70" rx="12" fill="#d8c498" stroke="#6a4b2b" stroke-width="8"/>
+  <text x="256" y="670" text-anchor="middle" font-family="Georgia, serif" font-size="39" font-weight="700" fill="#2b2117">Flechas</text>
+  <path d="M50 48 L102 26 L154 48 L132 104 L72 104 Z" fill="url(#violet)" stroke="#f6d9ff" stroke-width="8"/>
+  <text x="102" y="89" text-anchor="middle" font-family="Arial, sans-serif" font-size="54" font-weight="900" fill="#fff">3</text>
+  <path d="M228 704 L284 704 L300 738 L212 738 Z" fill="#607d9a" stroke="#b8c7d8" stroke-width="6"/>
+  <g transform="translate(256 721) scale(0.55)"><path d="M-58 42 L48 -42 M-34 54 L64 -20 M-66 8 L22 -62" stroke="#edf4ff" stroke-width="8"/><path d="M48 -42 L72 -58 L60 -30 M64 -20 L88 -36 L76 -8 M22 -62 L46 -78 L34 -50" fill="none" stroke="#edf4ff" stroke-width="8"/></g>
+  <rect x="40" y="34" width="432" height="700" rx="36" fill="none" stroke="#c7b072" stroke-width="10"/>
+  <rect x="56" y="50" width="400" height="668" rx="28" fill="none" stroke="#22262c" stroke-width="8"/>
+  
+</svg>
